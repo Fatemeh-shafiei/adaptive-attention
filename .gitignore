@@ -79,6 +79,14 @@ target/
 # Jupyter Notebook
 .ipynb_checkpoints
 
+# LaTeX build files (keep the report source and final PDF)
+report/*.aux
+report/*.out
+report/*.toc
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+
 # IPython
 profile_default/
 ipython_config.py
