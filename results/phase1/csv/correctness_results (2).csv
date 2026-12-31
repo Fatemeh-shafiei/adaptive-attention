@@ -1,0 +1,44 @@
+test,sequence_length,batch_size,comparison_dtype,window_size,expected_result,observed_result,max_abs_error,mean_abs_error,rtol,atol,matches_tolerance
+full_vs_native,128,2,torch.float64,,match within tolerance,pass,0.0029296875,0.00018479723075870425,0.001,0.0001,True
+blockwise_vs_reference,128,2,torch.float64,64,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+blockwise_vs_reference,128,2,torch.float64,128,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+reference_equal_window_vs_full,128,2,torch.float64,128,match Full,pass,0.0,0.0,0.001,0.0001,True
+blockwise_equal_window_vs_full,128,2,torch.float64,128,match Full,pass,0.0,0.0,0.001,0.0001,True
+blockwise_vs_reference,128,2,torch.float64,256,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+reference_strictly_large_window_vs_full,128,2,torch.float64,256,match Full,pass,0.0,0.0,0.001,0.0001,True
+blockwise_strictly_large_window_vs_full,128,2,torch.float64,256,match Full,pass,0.0,0.0,0.001,0.0001,True
+blockwise_vs_reference,128,2,torch.float64,512,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+reference_strictly_large_window_vs_full,128,2,torch.float64,512,match Full,pass,0.0,0.0,0.001,0.0001,True
+blockwise_strictly_large_window_vs_full,128,2,torch.float64,512,match Full,pass,0.0,0.0,0.001,0.0001,True
+full_vs_native,256,2,torch.float64,,match within tolerance,pass,0.0059814453125,0.00019039036124013364,0.001,0.0001,True
+blockwise_vs_reference,256,2,torch.float64,64,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+blockwise_vs_reference,256,2,torch.float64,128,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+blockwise_vs_reference,256,2,torch.float64,256,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+reference_equal_window_vs_full,256,2,torch.float64,256,match Full,pass,0.0,0.0,0.001,0.0001,True
+blockwise_equal_window_vs_full,256,2,torch.float64,256,match Full,pass,0.0,0.0,0.001,0.0001,True
+blockwise_vs_reference,256,2,torch.float64,512,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+reference_strictly_large_window_vs_full,256,2,torch.float64,512,match Full,pass,0.0,0.0,0.001,0.0001,True
+blockwise_strictly_large_window_vs_full,256,2,torch.float64,512,match Full,pass,0.0,0.0,0.001,0.0001,True
+full_vs_native,512,2,torch.float64,,match within tolerance,pass,0.0059814453125,0.0002049756294582039,0.001,0.0001,True
+blockwise_vs_reference,512,2,torch.float64,64,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+blockwise_vs_reference,512,2,torch.float64,128,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+blockwise_vs_reference,512,2,torch.float64,256,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+blockwise_vs_reference,512,2,torch.float64,512,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+reference_equal_window_vs_full,512,2,torch.float64,512,match Full,pass,0.0,0.0,0.001,0.0001,True
+blockwise_equal_window_vs_full,512,2,torch.float64,512,match Full,pass,0.0,0.0,0.001,0.0001,True
+blockwise_vs_reference,512,2,torch.float64,1024,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+reference_strictly_large_window_vs_full,512,2,torch.float64,1024,match Full,pass,0.0,0.0,0.001,0.0001,True
+blockwise_strictly_large_window_vs_full,512,2,torch.float64,1024,match Full,pass,0.0,0.0,0.001,0.0001,True
+full_vs_native,1024,2,torch.float64,,match within tolerance,pass,0.0114898681640625,0.00022749071649741381,0.001,0.0001,True
+blockwise_vs_reference,1024,2,torch.float64,64,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+blockwise_vs_reference,1024,2,torch.float64,128,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+blockwise_vs_reference,1024,2,torch.float64,256,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+blockwise_vs_reference,1024,2,torch.float64,512,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+blockwise_vs_reference,1024,2,torch.float64,1024,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+reference_equal_window_vs_full,1024,2,torch.float64,1024,match Full,pass,0.0,0.0,0.001,0.0001,True
+blockwise_equal_window_vs_full,1024,2,torch.float64,1024,match Full,pass,0.0,0.0,0.001,0.0001,True
+blockwise_vs_reference,1024,2,torch.float64,2048,match within tolerance,pass,0.0,0.0,0.001,0.0001,True
+reference_strictly_large_window_vs_full,1024,2,torch.float64,2048,match Full,pass,0.0,0.0,0.001,0.0001,True
+blockwise_strictly_large_window_vs_full,1024,2,torch.float64,2048,match Full,pass,0.0,0.0,0.001,0.0001,True
+full_future_isolation,128,2,torch.float64,64,earlier logits unchanged,pass,0.0,0.0,0.001,0.0001,True
+blockwise_future_isolation,128,2,torch.float64,64,earlier logits unchanged,pass,0.0,0.0,0.001,0.0001,True
