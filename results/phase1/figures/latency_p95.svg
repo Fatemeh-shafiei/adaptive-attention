@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="31" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="600">P95 forward latency</text>
+<line x1="88" y1="428.0" x2="870" y2="428.0" stroke="#e4e7eb"/>
+<text x="76" y="432.0" text-anchor="end" font-family="sans-serif" font-size="12" fill="#333">-0.0744</text>
+<line x1="88" y1="354.0" x2="870" y2="354.0" stroke="#e4e7eb"/>
+<text x="76" y="358.0" text-anchor="end" font-family="sans-serif" font-size="12" fill="#333">0.709</text>
+<line x1="88" y1="280.0" x2="870" y2="280.0" stroke="#e4e7eb"/>
+<text x="76" y="284.0" text-anchor="end" font-family="sans-serif" font-size="12" fill="#333">1.49</text>
+<line x1="88" y1="206.0" x2="870" y2="206.0" stroke="#e4e7eb"/>
+<text x="76" y="210.0" text-anchor="end" font-family="sans-serif" font-size="12" fill="#333">2.27</text>
+<line x1="88" y1="132.0" x2="870" y2="132.0" stroke="#e4e7eb"/>
+<text x="76" y="136.0" text-anchor="end" font-family="sans-serif" font-size="12" fill="#333">3.06</text>
+<line x1="88" y1="58.0" x2="870" y2="58.0" stroke="#e4e7eb"/>
+<text x="76" y="62.0" text-anchor="end" font-family="sans-serif" font-size="12" fill="#333">3.84</text>
+<line x1="88" y1="58" x2="88" y2="428" stroke="#333"/>
+<line x1="88" y1="428" x2="870" y2="428" stroke="#333"/>
+<text x="88.0" y="451" text-anchor="middle" font-family="sans-serif" font-size="12">128</text>
+<text x="348.7" y="451" text-anchor="middle" font-family="sans-serif" font-size="12">256</text>
+<text x="609.3" y="451" text-anchor="middle" font-family="sans-serif" font-size="12">512</text>
+<text x="870.0" y="451" text-anchor="middle" font-family="sans-serif" font-size="12">1024</text>
+<polyline points="88.0,386.5 348.7,376.7 609.3,232.5 870.0,89.6" fill="none" stroke="#202a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="88.0" cy="386.5" r="4" fill="#202a44"/>
+<circle cx="348.7" cy="376.7" r="4" fill="#202a44"/>
+<circle cx="609.3" cy="232.5" r="4" fill="#202a44"/>
+<circle cx="870.0" cy="89.6" r="4" fill="#202a44"/>
+<polyline points="88.0,341.0 348.7,292.6 609.3,338.0 870.0,118.9" fill="none" stroke="#2878b5" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="88.0" cy="341.0" r="4" fill="#2878b5"/>
+<circle cx="348.7" cy="292.6" r="4" fill="#2878b5"/>
+<circle cx="609.3" cy="338.0" r="4" fill="#2878b5"/>
+<circle cx="870.0" cy="118.9" r="4" fill="#2878b5"/>
+<polyline points="88.0,396.3 348.7,375.9 609.3,210.0 870.0,131.3" fill="none" stroke="#38a169" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="88.0" cy="396.3" r="4" fill="#38a169"/>
+<circle cx="348.7" cy="375.9" r="4" fill="#38a169"/>
+<circle cx="609.3" cy="210.0" r="4" fill="#38a169"/>
+<circle cx="870.0" cy="131.3" r="4" fill="#38a169"/>
+<polyline points="88.0,396.1 348.7,375.9 609.3,332.4 870.0,88.8" fill="none" stroke="#e09f3e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="88.0" cy="396.1" r="4" fill="#e09f3e"/>
+<circle cx="348.7" cy="375.9" r="4" fill="#e09f3e"/>
+<circle cx="609.3" cy="332.4" r="4" fill="#e09f3e"/>
+<circle cx="870.0" cy="88.8" r="4" fill="#e09f3e"/>
+<polyline points="88.0,397.2 348.7,374.5 609.3,222.1 870.0,91.9" fill="none" stroke="#a23b72" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="88.0" cy="397.2" r="4" fill="#a23b72"/>
+<circle cx="348.7" cy="374.5" r="4" fill="#a23b72"/>
+<circle cx="609.3" cy="222.1" r="4" fill="#a23b72"/>
+<circle cx="870.0" cy="91.9" r="4" fill="#a23b72"/>
+<line x1="88" y1="478" x2="110" y2="478" stroke="#202a44" stroke-width="2.5"/>
+<text x="117" y="482" font-family="sans-serif" font-size="12" fill="#222">Full</text>
+<line x1="188" y1="478" x2="210" y2="478" stroke="#2878b5" stroke-width="2.5"/>
+<text x="217" y="482" font-family="sans-serif" font-size="12" fill="#222">Local W=64</text>
+<line x1="313" y1="478" x2="335" y2="478" stroke="#38a169" stroke-width="2.5"/>
+<text x="342" y="482" font-family="sans-serif" font-size="12" fill="#222">Local W=128</text>
+<line x1="445" y1="478" x2="467" y2="478" stroke="#e09f3e" stroke-width="2.5"/>
+<text x="474" y="482" font-family="sans-serif" font-size="12" fill="#222">Local W=256</text>
+<line x1="577" y1="478" x2="599" y2="478" stroke="#a23b72" stroke-width="2.5"/>
+<text x="606" y="482" font-family="sans-serif" font-size="12" fill="#222">Local W=512</text>
+<text x="450.0" y="512" text-anchor="middle" font-family="sans-serif" font-size="13">Input sequence length (L)</text>
+<text x="19" y="260.0" text-anchor="middle" transform="rotate(-90 19 260.0)" font-family="sans-serif" font-size="13">Seconds</text>
+</svg>
